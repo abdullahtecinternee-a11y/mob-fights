@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "mobfight",
+  "version": "${version}",
+  "name": "Mob Fight",
+  "description": "Make any mob fight any mob with /mobfight",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.mobfight.MobFight"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
